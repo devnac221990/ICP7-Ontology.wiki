@@ -11,7 +11,7 @@ I have learned about how to use protege tool and using protege tool to construct
 
 # Question: Screenshot of the creating an OWL file using protege desktop tool:
 
-https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/1.%20Creating%20and%20saving%20file.JPG?raw=true)
+![Alt text](https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/1.%20Creating%20and%20saving%20file.JPG?raw=true)
 
 # Question: a. Report the entities
 
@@ -21,7 +21,8 @@ a) Ethnicity
 b) Person
 c) Gender
 Under the superclass owl:thing we create the above subclasses.
-https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/2.%20Create%20Subclasses.JPG?raw=true)
+
+![Alt text](https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/2.%20Create%20Subclasses.JPG?raw=true)
 
 # Question b. Report the predicates
 
@@ -38,12 +39,12 @@ Then we create subclasses in person as shown below.
 
 # Creating Subclasses
 
-https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/3.%20Creating%20subclasses%20in%20person.JPG?raw=true)
-https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/4.%20Subclasses%20created.JPG?raw=true)
+![Alt text](https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/3.%20Creating%20subclasses%20in%20person.JPG?raw=true)
+![Alt text](https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/4.%20Subclasses%20created.JPG?raw=true)
 
 # Creating instances in Gender 
 
-https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/5.%20Creating%20Named%20individuals.JPG?raw=true)
+![Alt text](https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/5.%20Creating%20Named%20individuals.JPG?raw=true)
 
 For the entity Gender, the predicates can be Male and Female can be added by adding individuals.
 
