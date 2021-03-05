@@ -1,6 +1,6 @@
 # Upload your ontology file and screenshots of visualization to GitHub and create a wiki report and video explanation of your ICP and submit it on canvas. 
 
-Question: Upload the screenshots:
+# Question: Upload the screenshots:
 
 # Step 1: Creating and saving the file
 
