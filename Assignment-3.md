@@ -75,9 +75,9 @@ Question: Upload the screenshots:
 
 ![Alt text](https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/20.%20Query%20execution%20result.JPG?raw=true)
 
-# Step 19: FInal Visualization result
+# Step 19: Final Visualization result
 
-![Alt text](https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/21.%20Final%20Visualization.JPG?raw=true
+![Alt text](https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/21.%20Final%20Visualization.JPG?raw=true)
 
 
 
