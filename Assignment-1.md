@@ -52,4 +52,10 @@ For the entity Gender, the predicates can be Male and Female can be added by add
 
 In this step, we create triplets as follows we create an individual named Mary who is a person, hasGender: Female or a person can be a parent and has a child. 
 
+Person - Daughter - Female
+hasGender: Female
+Person - Female - FullName:Mary Jost
 
+![Alt text](https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/11.%20Add%20restriction%20to%20a%20person.JPG?raw=true)
+
+![Alt text](https://github.com/devnac221990/ICP7-Ontology/blob/main/Screenshots/16.%20Making%20family%20ontology.JPG?raw=true)
